@@ -1,18 +1,25 @@
-<!DOCTYPE html><html lang="ru"><head><title>Вступить — Эрвальд</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="../../assets/favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../css/style.css"></head><body>
-<header class="top"><div class="wrap bar"><a class="brand" href="../../"><img src="../../assets/favicon.svg" alt="">Эрвальд</a><button class="burger" aria-expanded="false" aria-label="Меню">Меню</button><nav><ul><li><a href="../../">Главная</a></li><li><a href="../government/">Власть</a></li><li><a href="../laws/">Законы</a></li><li><a href="../join/" aria-current="page">Вступить</a></li></ul></nav></div></header>
-<main>
-<div class="page-head"><div class="wrap"><h1>Стать гражданином</h1><p class="muted">Заполните анкету, скопируйте её и отправьте в канал «анкеты» на нашем сервере.</p></div></div>
-<section class="block"><div class="wrap">
- <a class="btn" href="https://discord.gg/your-invite" target="_blank" rel="noopener">Зайти на Discord-сервер</a>
- <form id="apply">
-  <label>Имя персонажа<input name="name" required></label>
-  <label>Возраст персонажа<input name="age" type="number" min="14" max="90" required></label>
-  <label>Сословие<select name="class"><option>Простолюдин</option><option>Торговец</option><option>Ремесленник</option><option>Воин</option><option>Дворянин</option></select></label>
-  <label>Краткая биография<textarea name="bio" required></textarea></label>
-  <label>Ваш ник в Discord<input name="discord" required></label>
-  <button class="btn" type="submit">Составить анкету</button>
- </form>
- <div id="result"><h2>Анкета готова</h2><pre id="anketa"></pre><button class="btn" id="copy" type="button">Скопировать</button></div>
-</div></section>
-</main>
-<footer><div class="wrap">Королевство Эрвальд — ролевой проект на сервере Discord. Всё, что здесь написано, вымысел.</div></footer><script src="../../js/main.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#f2eee4"><meta name="description" content="Эрвальд — ролевой мир северного королевства, созданный вместе с его жителями.">
+ <title>Стать гражданином — Эрвальд</title><link rel="icon" href="../../assets/favicon.svg">
+ <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<header class="site-header"><div class="wrap header-inner">
+ <a class="brand" href="../../" aria-label="Эрвальд — на главную"><span class="brand-mark"><img src="../../assets/favicon.svg" alt=""></span><span class="brand-name">Эрвальд<small>Северное королевство</small></span></a>
+ <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav"><span class="burger-lines" aria-hidden="true"></span><span>Меню</span></button>
+ <nav id="site-nav" aria-label="Основная навигация"><ul><li><a href="../../">Главная</a></li><li><a href="../../pages/government/">Устройство</a></li><li><a href="../../pages/laws/">Законы</a></li><li><a href="../../pages/join/" aria-current="page">Вступить</a></li></ul></nav>
+ <a class="header-cta" href="../../pages/join/">Начать историю <span aria-hidden="true">↗</span></a>
+</div></header>
+<main id="main"><section class="page-hero"><div class="wrap page-hero-inner"><div><span class="overline">КОРОЛЕВСТВО / 03</span><h1>Твоя история<br><em>начинается здесь.</em></h1></div><div class="page-intro"><span class="page-symbol">✳</span><p>Создай персонажа и найди своё место в северном королевстве.</p></div></div></section>
+<section class="section"><div class="wrap content-grid join-grid"><div class="section-aside"><span class="overline">ПЕРВЫЙ ШАГ</span><h2>Добро пожаловать<br><em>в Эрвальд.</em></h2><p>Заполни анкету, скопируй её и отправь в канал «анкеты» на нашем сервере Discord.</p><div class="steps"><div><span>01</span> Придумай своего персонажа</div><div><span>02</span> Заполни анкету</div><div><span>03</span> Отправь её в Discord</div></div><p class="discord-note">Ссылка-приглашение на сервер пока не указана.</p></div><div class="form-panel"><div class="form-heading"><div><span class="overline">АНКЕТА ГРАЖДАНИНА</span><h2>Расскажи о себе.</h2></div><span>✳</span></div>
+<form id="apply"><label>Имя персонажа<input name="name" required autocomplete="off" placeholder="Как тебя зовут?"></label><div class="form-row"><label>Возраст персонажа<input name="age" type="number" min="14" max="90" required placeholder="От 14 до 90"></label><label>Сословие<select name="class"><option>Простолюдин</option><option>Торговец</option><option>Ремесленник</option><option>Воин</option><option>Дворянин</option></select></label></div><label>Краткая биография<textarea name="bio" required placeholder="Какая история привела тебя в Эрвальд?"></textarea></label><label>Твой ник в Discord<input name="discord" required autocomplete="off" placeholder="Имя пользователя"></label><button class="btn btn-dark" type="submit">Составить анкету <span>↗</span></button></form>
+<div id="result" aria-live="polite"><span class="overline">ГОТОВО</span><h2>Анкета составлена.</h2><p>Скопируй её и отправь в канал «анкеты».</p><pre id="anketa"></pre><button class="btn btn-dark" id="copy" type="button">Скопировать <span>↗</span></button><p id="copy-status" role="status"></p></div></div></div></section></main>
+<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="footer-brand" href="../../">Эрвальд<span>✳</span></a><p>Истории, которые мы создаём вместе.</p></div><div class="footer-nav"><span>Исследовать</span><a href="../../pages/government/">Устройство</a><a href="../../pages/laws/">Законы</a><a href="../../pages/join/">Вступить</a></div><div class="footer-note"><span>О проекте</span><p>Ролевой проект на сервере Discord. Все события и персонажи вымышлены.</p></div></div><div class="footer-bottom"><span>КОРОЛЕВСТВО ЭРВАЛЬД</span><span>СОЗДАНО ДЛЯ ИСТОРИЙ &nbsp; ✳</span></div></div></footer>
+<script src="../../js/main.js"></script>
+</body></html>

@@ -3,24 +3,46 @@ if (location.pathname.endsWith('/index.html')) {
   history.replaceState(history.state, '', location.pathname.slice(0, -'index.html'.length) + location.search + location.hash);
 }
 
-// Меню на телефоне
-const burger=document.querySelector('.burger'),menu=document.querySelector('nav');
-if(burger)burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+const burger = document.querySelector('.burger');
+const menu = document.querySelector('#site-nav');
+if (burger && menu) {
+  burger.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.classList.contains('open')) {
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.focus();
+    }
+  });
+}
 
-// Игровая дата: 1 реальный месяц = 1 год в Эрвальде
-const dateEl=document.getElementById('rp-year');
-if(dateEl){const n=new Date(),m=(n.getFullYear()-2024)*12+n.getMonth(),year=412+m;dateEl.textContent=year+' год от Основания';const stat=document.getElementById('rp-year-stat');if(stat)stat.textContent=year}
+// Игровая дата: один реальный месяц равен одному году в Эрвальде.
+const dateEl = document.getElementById('rp-year');
+if (dateEl) {
+  const now = new Date();
+  const year = 412 + (now.getFullYear() - 2024) * 12 + now.getMonth();
+  dateEl.textContent = year + ' год от Основания';
+}
 
-// Анкета: собираем текст для копирования в Discord
-const form=document.getElementById('apply');
-if(form)form.addEventListener('submit',e=>{
- e.preventDefault();
- const d=Object.fromEntries(new FormData(form));
- const text=`**Анкета гражданина Эрвальда**\nИмя персонажа: ${d.name}\nВозраст: ${d.age}\nСословие: ${d.class}\nБиография: ${d.bio}\nDiscord: ${d.discord}`;
- document.getElementById('anketa').textContent=text;
- document.getElementById('result').style.display='block';
+// Анкета собирается локально и не отправляется на сервер.
+const form = document.getElementById('apply');
+if (form) form.addEventListener('submit', event => {
+  event.preventDefault();
+  const data = Object.fromEntries(new FormData(form));
+  document.getElementById('anketa').textContent = `**Анкета гражданина Эрвальда**\nИмя персонажа: ${data.name}\nВозраст: ${data.age}\nСословие: ${data.class}\nБиография: ${data.bio}\nDiscord: ${data.discord}`;
+  document.getElementById('result').style.display = 'block';
+  document.getElementById('copy-status').textContent = '';
 });
-const copy=document.getElementById('copy');
-if(copy)copy.addEventListener('click',()=>{
- navigator.clipboard.writeText(document.getElementById('anketa').textContent).then(()=>{copy.textContent='Скопировано'})
+const copy = document.getElementById('copy');
+if (copy) copy.addEventListener('click', async () => {
+  const status = document.getElementById('copy-status');
+  try {
+    await navigator.clipboard.writeText(document.getElementById('anketa').textContent);
+    status.textContent = 'Анкета скопирована.';
+  } catch {
+    status.textContent = 'Не удалось скопировать автоматически. Выделите текст анкеты и скопируйте его вручную.';
+  }
 });
