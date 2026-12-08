@@ -1,33 +1,34 @@
 <!DOCTYPE html><html lang="ru"><head><title>Королевство Эрвальд</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="assets/favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body>
-<header class="top"><div class="wrap bar"><a class="brand" href="index.html"><img src="assets/favicon.svg" alt="">Эрвальд</a><button class="burger" aria-expanded="false" aria-label="Меню">Меню</button><nav><ul><li><a href="index.html" aria-current="page">Главная</a></li><li><a href="pages/government.html">Власть</a></li><li><a href="pages/laws.html">Законы</a></li><li><a href="pages/join.html">Вступить</a></li></ul></nav></div></header>
+<header class="top"><div class="wrap bar"><a class="brand" href="./"><img src="assets/favicon.svg" alt="">Эрвальд</a><button class="burger" aria-expanded="false" aria-label="Меню">Меню</button><nav><ul><li><a href="./" aria-current="page">Главная</a></li><li><a href="pages/government.html">Власть</a></li><li><a href="pages/laws.html">Законы</a></li><li><a href="pages/join.html">Вступить</a></li></ul></nav></div></header>
 <main>
 <div class="hero"><div class="wrap">
  <div>
+  <span class="eyebrow"><span></span> Ролевой мир · Северные земли</span>
   <span class="date">Сейчас в королевстве: <b id="rp-year">412 год от Основания</b></span>
-  <h1>Королевство Эрвальд</h1>
+  <h1>История начинается <em>в Эрвальде.</em></h1>
   <p>Северное государство холодных озёр, каменных крепостей и торговых трактов. Здесь решают дела на совете, держат слово и пишут историю вместе с другими игроками.</p>
-  <a class="btn" href="pages/join.html">Стать гражданином</a><a class="btn ghost" href="pages/laws.html">Читать законы</a>
+  <div class="hero-actions"><a class="btn" href="pages/join.html">Стать гражданином <span aria-hidden="true">↗</span></a><a class="btn ghost" href="pages/laws.html">Читать законы <span aria-hidden="true">→</span></a></div>
  </div>
- <svg class="shield" viewBox="0 0 200 240" role="img" aria-label="Герб Эрвальда"><path d="M10 10h180v110c0 55-45 90-90 110C55 210 10 175 10 120z" fill="#a4343a" stroke="#e8eef2" stroke-width="6"/><path d="M100 45l45 105H55z" fill="#e8eef2"/><path d="M100 75l22 52H78z" fill="#a4343a"/><circle cx="100" cy="185" r="9" fill="#6f8a6c"/></svg>
+ <div class="hero-emblem"><span>Северное королевство</span><svg class="shield" viewBox="0 0 200 240" role="img" aria-label="Герб Эрвальда"><path d="M10 10h180v110c0 55-45 90-90 110C55 210 10 175 10 120z" fill="#a4343a" stroke="#e8eef2" stroke-width="6"/><path d="M100 45l45 105H55z" fill="#e8eef2"/><path d="M100 75l22 52H78z" fill="#a4343a"/><circle cx="100" cy="185" r="9" fill="#6f8a6c"/></svg><small>Сила в единстве</small></div>
 </div></div>
 
-<section class="block"><div class="wrap">
+<section class="stats-section"><div class="wrap">
  <div class="stats">
-  <div><b>412</b>год существования</div><div><b>5</b>провинций</div><div><b>3</b>сословия</div><div><b>Совет</b>решает всё важное</div>
+  <div><b id="rp-year-stat">412</b><span>год существования</span></div><div><b>05</b><span>провинций</span></div><div><b>03</b><span>сословия</span></div><div><b>Совет</b><span>решает всё важное</span></div>
  </div>
 </div></section>
 
 <section class="block"><div class="wrap">
- <h2>Чем живёт Эрвальд</h2>
+ <div class="section-heading"><div><span class="section-kicker">Жизнь королевства</span><h2>Чем живёт Эрвальд</h2></div><p>Мир, который складывается из историй его жителей.</p></div>
  <div class="cols">
-  <article><h3>Политика</h3><p>Король правит вместе с Советом лордов. Любой гражданин может подать прошение и быть услышанным.</p></article>
-  <article><h3>Торговля</h3><p>Озёрные порты, рудники и ярмарки. Свои лавки, гильдии и караваны открывают сами игроки.</p></article>
-  <article><h3>Война и оборона</h3><p>Королевская гвардия, ополчение и наёмные отряды. Конфликты разыгрываются по правилам, а не в чате.</p></article>
+  <article><span class="card-number">01 / СОВЕТ</span><h3>Политика</h3><p>Король правит вместе с Советом лордов. Любой гражданин может подать прошение и быть услышанным.</p></article>
+  <article><span class="card-number">02 / ГИЛЬДИИ</span><h3>Торговля</h3><p>Озёрные порты, рудники и ярмарки. Свои лавки, гильдии и караваны открывают сами игроки.</p></article>
+  <article><span class="card-number">03 / ГВАРДИЯ</span><h3>Война и оборона</h3><p>Королевская гвардия, ополчение и наёмные отряды. Конфликты разыгрываются по правилам, а не в чате.</p></article>
  </div>
 </div></section>
 
-<section class="block"><div class="wrap">
- <h2>Коротко об истории</h2>
+<section class="block history"><div class="wrap history-grid">
+ <div><span class="section-kicker">Предание севера</span><h2>Коротко об истории</h2></div>
  <p>Эрвальд основал Хальдор Седой, объединив семь родов у Белого озера. С тех пор королевство пережило Долгую зиму, раскол провинций и войну за рудники. Сейчас страна восстанавливается, а на трон претендуют несколько знатных домов.</p>
 </div></section>
 </main>
