@@ -1,18 +1,11 @@
-<!DOCTYPE html><html lang="ru"><head><title>Вступить — Эрвальд</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="../assets/favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="../css/style.css"></head><body>
-<header class="top"><div class="wrap bar"><a class="brand" href="../"><img src="../assets/favicon.svg" alt="">Эрвальд</a><button class="burger" aria-expanded="false" aria-label="Меню">Меню</button><nav><ul><li><a href="../">Главная</a></li><li><a href="government.html">Власть</a></li><li><a href="laws.html">Законы</a></li><li><a href="join.html" aria-current="page">Вступить</a></li></ul></nav></div></header>
-<main>
-<div class="page-head"><div class="wrap"><h1>Стать гражданином</h1><p class="muted">Заполните анкету, скопируйте её и отправьте в канал «анкеты» на нашем сервере.</p></div></div>
-<section class="block"><div class="wrap">
- <a class="btn" href="https://discord.gg/your-invite" target="_blank" rel="noopener">Зайти на Discord-сервер</a>
- <form id="apply">
-  <label>Имя персонажа<input name="name" required></label>
-  <label>Возраст персонажа<input name="age" type="number" min="14" max="90" required></label>
-  <label>Сословие<select name="class"><option>Простолюдин</option><option>Торговец</option><option>Ремесленник</option><option>Воин</option><option>Дворянин</option></select></label>
-  <label>Краткая биография<textarea name="bio" required></textarea></label>
-  <label>Ваш ник в Discord<input name="discord" required></label>
-  <button class="btn" type="submit">Составить анкету</button>
- </form>
- <div id="result"><h2>Анкета готова</h2><pre id="anketa"></pre><button class="btn" id="copy" type="button">Скопировать</button></div>
-</div></section>
-</main>
-<footer><div class="wrap">Королевство Эрвальд — ролевой проект на сервере Discord. Всё, что здесь написано, вымысел.</div></footer><script src="../js/main.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Переход — Эрвальд</title>
+<script>location.replace("join/" + location.search + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=join/"></noscript>
+</head>
+<body><p>Страница переехала. <a href="join/">Перейти на новую страницу</a>.</p></body>
+</html>

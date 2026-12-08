@@ -1,4 +1,4 @@
-// Главная страница доступна по адресу каталога, без index.html.
+// Страницы доступны по адресам каталогов, без index.html.
 if (location.pathname.endsWith('/index.html')) {
   history.replaceState(history.state, '', location.pathname.slice(0, -'index.html'.length) + location.search + location.hash);
 }
